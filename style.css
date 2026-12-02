@@ -1,0 +1,136 @@
+:root {
+  --green: #414d34;
+  --cream: #e6dac8;
+  --paper: #fbf9f5;
+  --ink: #2b2b28;
+  --muted: #6d6a62;
+  --accent: #8a2f2a;
+  --title: "Bebas Neue", "Arial Narrow", sans-serif;
+  --body: "Roboto Slab", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 300 17px/1.6 var(--body);
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* ---------- Barre du haut ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .7rem clamp(1rem, 4vw, 3rem);
+  background: var(--green); color: var(--cream);
+}
+.brand { font: 1.6rem/1 var(--title); letter-spacing: .04em; text-decoration: none; }
+.topbar nav { display: flex; align-items: center; gap: clamp(.8rem, 2.5vw, 2rem); font-size: .9rem; }
+.topbar nav a { text-decoration: none; }
+.topbar nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.btn {
+  display: inline-block; padding: .35em 1em;
+  border: 1px solid currentColor; border-radius: 2px; text-decoration: none;
+}
+.topbar .btn:hover { background: var(--cream); color: var(--green); text-decoration: none; }
+
+/* ---------- Accueil ---------- */
+.hero { background: var(--green); color: var(--cream); overflow: hidden; }
+.hero-text { padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem) 1rem; }
+.hero h1 { margin: 0; font: clamp(3rem, 8vw, 6rem)/1 var(--title); letter-spacing: .03em; }
+.hero-sub { margin: .4rem 0 1.5rem; font-size: clamp(1rem, 2vw, 1.25rem); }
+.hero-contact { margin: 0; font-size: .95rem; }
+.hero-contact a { text-decoration: none; }
+.hero-contact a:hover { text-decoration: underline; }
+.lettering { width: 100%; }
+
+/* ---------- Sommaire ---------- */
+.index { padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem); }
+.section-title {
+  margin: 0 0 2rem; font: clamp(2.4rem, 5vw, 3.5rem)/1 var(--title);
+  color: var(--green); letter-spacing: .03em;
+}
+.cards {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 2rem;
+}
+@media (min-width: 600px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .cards { grid-template-columns: repeat(4, 1fr); } }
+.cards a { display: block; text-decoration: none; }
+.cards img { border: 1px solid #e4e0d8; transition: transform .25s ease, box-shadow .25s ease; }
+.cards a:hover img { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+.card-title { display: block; margin-top: .8rem; font: 1.6rem/1.1 var(--title); letter-spacing: .03em; }
+.card-sub { display: block; font-size: .85rem; color: var(--muted); }
+
+/* ---------- Projets ---------- */
+.project {
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem);
+  border-top: 1px solid #e4e0d8;
+}
+.project-head { max-width: 62rem; margin-bottom: 2rem; }
+.kicker { margin: 0; font: 1.2rem/1 var(--title); color: var(--accent); letter-spacing: .1em; }
+.project h2 { margin: .2rem 0 .3rem; font: clamp(2.2rem, 5vw, 3.6rem)/1 var(--title); letter-spacing: .02em; }
+.project.small h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.subtitle { margin: 0 0 1.2rem; font-size: clamp(1.05rem, 2vw, 1.3rem); }
+.meta {
+  display: grid; grid-template-columns: max-content 1fr; gap: .2rem 1.2rem;
+  margin: 0; font-size: .9rem;
+}
+.meta dt { font-weight: 400; }
+.meta dd { margin: 0; color: var(--muted); }
+
+.boards { display: grid; gap: clamp(1rem, 3vw, 2.5rem); }
+.board {
+  width: 100%; aspect-ratio: 1123 / 794;
+  background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08);
+  cursor: zoom-in;
+}
+
+/* ---------- Intercalaire ---------- */
+.divider {
+  background: var(--green); color: var(--cream);
+  padding: clamp(4rem, 10vw, 8rem) clamp(1rem, 4vw, 3rem) clamp(1.5rem, 3vw, 2.5rem);
+  text-align: right;
+}
+.divider h2 { margin: 0; font: clamp(3rem, 10vw, 8rem)/.9 var(--title); letter-spacing: .02em; }
+
+/* ---------- Contact ---------- */
+.contact {
+  background: var(--green); color: var(--cream); text-align: center;
+  padding: clamp(3rem, 8vw, 6rem) 1rem 2rem;
+}
+.contact h2 { margin: 0 0 1rem; font: clamp(2.4rem, 6vw, 4rem)/1 var(--title); }
+.contact p { margin: .3rem 0; }
+.contact a { text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+.btn.light { margin-top: 1.5rem; }
+.btn.light:hover { background: var(--cream); color: var(--green); text-decoration: none; }
+.foot { margin-top: 3rem !important; font-size: .8rem; opacity: .7; }
+
+/* ---------- Visionneuse ---------- */
+.lightbox {
+  width: 100vw; height: 100vh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0;
+  background: rgba(20, 22, 18, .96);
+}
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox::backdrop { background: transparent; }
+.lightbox img { max-width: 94vw; max-height: 94vh; object-fit: contain; cursor: zoom-out; }
+.lightbox button {
+  position: absolute; border: 0; background: none; color: var(--cream);
+  font: 3rem/1 var(--body); cursor: pointer; padding: .5rem 1rem; opacity: .75;
+}
+.lightbox button:hover { opacity: 1; }
+.lb-close { top: .5rem; right: .5rem; }
+.lb-prev { left: .5rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: .5rem; top: 50%; transform: translateY(-50%); }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .topbar nav a:not(.btn):nth-child(2) { display: none; }
+  .meta { grid-template-columns: 1fr; }
+  .meta dd { margin-bottom: .4rem; }
+}
