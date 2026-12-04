@@ -100,6 +100,40 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .divider h2 { margin: 0; font: clamp(3rem, 10vw, 8rem)/.9 var(--title); letter-spacing: .02em; }
 
+/* ---------- CV ---------- */
+.cv {
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem);
+  border-top: 1px solid #e4e0d8; background: #fff;
+}
+.cv-grid {
+  max-width: 72rem; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: clamp(2rem, 5vw, 4rem);
+}
+.cv-main { border-left: 2px solid var(--ink); padding-left: clamp(1.5rem, 4vw, 3rem); }
+.cv p { margin: 0 0 .7rem; }
+.cv a { text-decoration: none; }
+.cv a:hover { text-decoration: underline; }
+.cv h3 { margin: 1.8rem 0 .5rem; font: clamp(1.6rem, 3vw, 2rem)/1 var(--title); letter-spacing: .02em; }
+.cv-side h3 { font-size: clamp(1.4rem, 2.5vw, 1.7rem); }
+.cv h4 { margin: 0; font-size: .95rem; font-weight: 400; text-transform: uppercase; letter-spacing: .02em; }
+.cv .job { margin-bottom: 1.1rem; }
+.cv .job p { margin: 0; }
+.cv-photo { width: 100%; max-width: 320px; }
+.cv-name { margin: 1.4rem 0 0; font: clamp(2rem, 4vw, 2.6rem)/1 var(--title); color: var(--accent); }
+.cv-title { margin: 0 0 1rem; font: clamp(2.2rem, 5vw, 3.4rem)/1 var(--title); color: var(--accent); text-align: right; }
+.cv-intro { text-align: justify; }
+.red { color: var(--accent); }
+.muted { color: var(--muted); }
+.label { color: var(--ink); font-weight: 400; }
+.cv-btn { margin-top: 1.5rem; color: var(--green); }
+.cv-btn:hover { background: var(--green); color: var(--cream); text-decoration: none !important; }
+
+@media (max-width: 760px) {
+  .cv-grid { grid-template-columns: 1fr; }
+  .cv-main { border-left: 0; padding-left: 0; border-top: 2px solid var(--ink); padding-top: 1.5rem; }
+  .cv-title { text-align: left; }
+}
+
 /* ---------- Contact ---------- */
 .contact {
   background: var(--green); color: var(--cream); text-align: center;
